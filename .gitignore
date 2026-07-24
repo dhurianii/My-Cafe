@@ -1,0 +1,17 @@
+# Environment / credentials — never commit
+.env
+config/db.local.php
+
+# Editor / OS noise
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# PHP / vendor
+vendor/
+composer.lock
+
+# Logs
+*.log

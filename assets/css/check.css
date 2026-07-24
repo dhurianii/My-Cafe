@@ -1,0 +1,56 @@
+/* ================= CHECKOUT PAGE ================= */
+
+body h2 {
+    text-align: center;
+    margin-top: 60px;
+    font-size: 34px;
+    color: #4e342e;
+}
+
+/* Checkout Form Container */
+form {
+    width: 100%;
+    max-width: 420px;
+    margin: 40px auto 80px auto;
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    text-align: center;
+}
+
+/* Input Field */
+form input[type="text"] {
+    width: 100%;
+    padding: 14px;
+    border-radius: 25px;
+    border: 1px solid #ddd;
+    outline: none;
+    font-size: 15px;
+    margin-bottom: 20px;
+    transition: 0.3s;
+}
+
+form input[type="text"]:focus {
+    border-color: #ffcc80;
+    box-shadow: 0 0 8px rgba(255, 204, 128, 0.4);
+}
+
+/* Confirm Button */
+form button {
+    width: 100%;
+    padding: 12px;
+    border-radius: 25px;
+    border: none;
+    background: #ffcc80;
+    color: #4e342e;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+form button:hover {
+    background: #ffe0b2;
+    transform: translateY(-3px);
+}
